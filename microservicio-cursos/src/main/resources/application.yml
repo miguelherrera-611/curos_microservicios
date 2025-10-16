@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: microservicio-cursos
+
+  r2dbc:
+    url: r2dbc:mysql://localhost:3306/gestion_cursos
+    username: root
+    password:
+    pool:
+      initial-size: 10
+      max-size: 20
+      max-idle-time: 30m
+
+server:
+  port: 8081
+
+logging:
+  level:
+    root: INFO
+    com.gestion.cursos.cursos: DEBUG
+    org.springframework.r2dbc: DEBUG
